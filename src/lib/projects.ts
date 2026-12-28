@@ -25,10 +25,9 @@ export const projects: Project[] = [
   {
     title: 'Empower Hardware',
     description:
-      'Marketing and product-catalog site for a family-owned industrial hardware distributor in Wood Dale, IL.',
+      'Marketing and product-catalog site for a family-owned industrial hardware distributor in Addison, IL.',
     tags: ['React', 'Vite', 'Vercel'],
-    url: 'https://empower-chi.vercel.app/',
+    url: 'https://empowerhardware.com/',
     image: '/images/portfolio/empower-hardware.jpg',
-    status: 'in-progress',
   },
 ]
