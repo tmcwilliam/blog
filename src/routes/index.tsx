@@ -46,6 +46,12 @@ function HomePage() {
           >
             LinkedIn ↗
           </a>
+          <a
+            href="mailto:t.mcwilliam@gmail.com"
+            className="text-sm text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-primary hover:decoration-primary"
+          >
+            Email
+          </a>
         </div>
       </div>
 

@@ -7,6 +7,12 @@ export function Footer() {
         </span>
         <div className="flex items-center gap-5">
           <a
+            href="mailto:t.mcwilliam@gmail.com"
+            className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+          >
+            Email
+          </a>
+          <a
             href="https://linkedin.com/in/travismcwilliam"
             target="_blank"
             rel="noopener noreferrer"
